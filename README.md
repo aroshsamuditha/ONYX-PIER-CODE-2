@@ -1,92 +1,28 @@
-# ONYX MD WhatsApp Bot - 24/7 Replit Setup
+# ONYX MD Pair Site
 
-## 🚀 Quick Start
+[ONYX MD](https://github.com/aroshsamuditha/ONYX-MD-V2) bot එකට `SESSION_ID` එක හදන site එක.
 
-1. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+1. Number එක දෙනවා, නැත්නම් QR එක scan කරනවා.
+2. WhatsApp → Linked devices එකෙන් link කරනවා.
+3. `ONYX~...` Session ID එක ඒ WhatsApp එකේම තමන්ගේ chat එකට එනවා.
 
-2. **Start the server:**
-   ```bash
-   npm start
-   ```
+Login එක Session ID එක ඇතුළෙම තියෙන නිසා Mega account එකක් ඕන නෑ. Server එකේ තියෙන තාවකාලික files වැඩේ ඉවර වුණ ගමන් මැකෙනවා.
 
-## 🔄 24/7 Operation Solutions
+## Run කරන්න
 
-### Option 1: UptimeRobot (Recommended)
-
-1. Go to [UptimeRobot](https://uptimerobot.com/)
-2. Create a free account
-3. Add a new monitor:
-   - **Monitor Type:** HTTP(s)
-   - **URL:** `https://your-replit-url.replit.co/health`
-   - **Check Interval:** 5 minutes
-   - **Alert When Down:** Yes
-
-### Option 2: Replit Keep-Alive
-
-1. **Set up environment variable:**
-   - In Replit, go to "Tools" → "Secrets"
-   - Add: `REPLIT_URL` = `https://your-replit-url.replit.co`
-
-2. **Run keep-alive script:**
-   ```bash
-   npm run keep-alive
-   ```
-
-### Option 3: External Monitoring Services
-
-- **Cron-job.org:** Set up a cron job to ping your health endpoint
-- **Pingdom:** Professional uptime monitoring
-- **StatusCake:** Free uptime monitoring
-
-## 🏥 Health Check Endpoint
-
-Your server now includes a health check endpoint:
-- **URL:** `https://your-replit-url.replit.co/health`
-- **Response:** JSON with status, timestamp, and uptime
-
-## 🔧 Configuration
-
-### Environment Variables
-- `PORT`: Server port (default: 8000)
-- `REPLIT_URL`: Your Replit URL for keep-alive script
-
-### PM2 Commands (if needed)
 ```bash
-npm run pm2-start    # Start with PM2
-npm run pm2-stop     # Stop PM2 process
-npm run pm2-restart  # Restart PM2 process
+npm install
+npm start      # http://localhost:8000
+npm test
 ```
 
-## 🛠️ Troubleshooting
+## Render එකේ free host කරන්න
 
-### If Replit stops unexpectedly:
-1. Check the console for error messages
-2. Ensure all dependencies are installed
-3. Verify the health endpoint is accessible
-4. Check Replit's resource usage
+Render → New → Blueprint → මේ repo එක තෝරන්න. `render.yaml` එකෙන් ඔක්කොම හැදෙනවා, variables ඕන නෑ. Free plan එකේ site එක sleep වෙලා තිබුණොත් මුලින්ම load වෙන්න විනාඩියක් විතර යනවා.
 
-### Common Issues:
-- **Memory limits:** Replit has memory constraints
-- **Inactivity timeout:** Use uptime monitoring
-- **Process crashes:** Check error logs
+## Settings (optional)
 
-## 📊 Monitoring
-
-The server includes:
-- ✅ Health check endpoint
-- ✅ Keep-alive mechanism
-- ✅ Error handling
-- ✅ Uptime logging
-
-## 🔗 Useful Links
-
-- [Replit Documentation](https://docs.replit.com/)
-- [UptimeRobot](https://uptimerobot.com/)
-- [PM2 Documentation](https://pm2.keymetrics.io/)
-
----
-
-**Note:** For 24/7 operation, we recommend using UptimeRobot or similar services to ping your health endpoint every 5-10 minutes. 
+| නම | විස්තරය |
+|---|---|
+| `PORT` | Default 8000 |
+| `MAX_JOBS` | එකවර pair කරන්න පුළුවන් ගණන. Default 10 |

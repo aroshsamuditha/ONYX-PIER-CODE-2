@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: onyx-pair
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: node index.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

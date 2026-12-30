@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ONYX MD - Pair</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="mark">ONYX MD</p>
+    <h1>ඔයාගේ bot එක WhatsApp එකට link කරන්න</h1>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-code" aria-selected="true">Code එකෙන්</button>
+    <button role="tab" id="tab-qr" aria-selected="false">QR එකෙන්</button>
+  </div>
+
+  <form id="form">
+    <div id="number-row">
+      <label for="number">WhatsApp number එක (රටේ code එකත් එක්ක)</label>
+      <input id="number" inputmode="tel" autocomplete="tel" placeholder="94771234567">
+    </div>
+    <button class="go" id="go" type="submit">Code එක ගන්න</button>
+  </form>
+
+  <section id="result" aria-live="polite" hidden>
+    <button id="code" type="button" title="Copy" hidden></button>
+    <img id="qr" alt="WhatsApp QR code" hidden>
+    <p id="status"></p>
+  </section>
+
+  <ol class="steps">
+    <li>WhatsApp → <b>Linked devices</b> → <b>Link a device</b></li>
+    <li id="step2"><b>Link with phone number instead</b> ඔබලා code එක ගහන්න</li>
+    <li>ඔයාගේම chat එකට එන <b>Session ID</b> එක bot එකේ <b>SESSION_ID</b> එකට දාන්න</li>
+  </ol>
+  <p class="warn">Session ID එක කාටවත් දෙන්න එපා. මේ site එකේ ඒක save වෙන්නේ නෑ.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
